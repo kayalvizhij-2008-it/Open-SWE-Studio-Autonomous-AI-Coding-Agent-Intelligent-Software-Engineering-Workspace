@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 dependencies = [
-    "deepagents==0.7.35",
+    "deepagents==0.7.42",
     # The types of the event endpoint requests the MDA deployment's channels send (mda/),
     # from the vendored SDK the deployment runs (vendor/README.md).
     "managed-deepagents>=0.10.1",
@@ -21,7 +21,7 @@ dependencies = [
     "langchain[mcp]>=1.4.10",
     "langgraph>=1.2.20",
     "markdownify>=1.2.3",
-    "markdown-it-py==4.2.0",
+    "markdown-it-py==4.3.0",
     "langchain-anthropic>=1.7.10",
     "langgraph-cli[inmem]>=0.4.40,<0.4.41",
     "langsmith>=0.14.17",
@@ -37,22 +37,22 @@ dependencies = [
     "aiohttp>=3.14.3",
     "alembic==1.20.1",
     "croniter>=6.0.0",
-    "sqlalchemy[asyncio]==2.1.8",
+    "sqlalchemy[asyncio]==2.1.9",
     "asyncpg==0.32.0",
     "pillow>=12.1.0",
     "Pygments>=2.21.0",
     "pyyaml>=6.0.3",
     "githubkit[auth-app]==0.17.1",
-    "githubkit-schemas[2022-11-28]==26.11.5",
+    "githubkit-schemas[2022-11-28]==26.11.19",
     "jinja2>=3.1.6",
     "langchain-typesafe==0.0.2",
-    "langchain-quickjs==0.3.12",
+    "langchain-quickjs==0.4.0",
     "open-swe-runtime-api",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "ty==0.0.95",
+    "ty==0.0.112",
     "pytest>=9.1.1",
     "pytest-asyncio>=1.4.0",
     "pytest-xdist>=3.8.0",
